@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Little Future ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="hearts">
+    <span>💖</span>
+    <span>💜</span>
+    <span>✨</span>
+    <span>💖</span>
+    <span>🌙</span>
+  </div>
+
+  <!-- Music -->
+  <audio id="bgMusic" loop>
+    <source src="music/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Our Little Future 🌙</h1>
+    <p>
+      Open these whenever you need comfort, love, motivation, or just a reminder that you're never alone.
+    </p>
+  </header>
+
+  <!-- OPEN WHEN -->
+  <section class="section">
+
+    <h2>💌 Open When...</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <button class="open-btn" onclick="openModal('sad')">
+          Open when you're sad
+        </button>
+      </div>
+
+      <div class="card">
+        <button class="open-btn" onclick="openModal('miss')">
+          Open when you miss me
+        </button>
+      </div>
+
+      <div class="card">
+        <button class="open-btn" onclick="openModal('motivation')">
+          Open when you need motivation
+        </button>
+      </div>
+
+      <div class="card">
+        <button class="open-btn" onclick="openModal('sleep')">
+          Open when you can't sleep
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FUTURE -->
+  <section class="section">
+
+    <h2>✨ Our Dream Future</h2>
+
+    <div class="future-grid">
+
+      <div class="future-card">
+        <h3>🏡 Future Apartment</h3>
+        <p>Small cozy apartment, movie nights, soft lights, and peaceful mornings together.</p>
+      </div>
+
+      <div class="future-card">
+        <h3>✈️ Travel Bucket List</h3>
+        <ul>
+          <li>Japan 🌸</li>
+          <li>South Korea 🌃</li>
+          <li>Switzerland ❄️</li>
+          <li>Paris 🗼</li>
+        </ul>
+      </div>
+
+      <div class="future-card">
+        <h3>👶 Baby Names</h3>
+        <ul>
+          <li>Eliana</li>
+          <li>Lucas</li>
+          <li>Kael</li>
+          <li>Amara</li>
+        </ul>
+      </div>
+
+      <div class="future-card">
+        <h3>🎶 Wedding Playlist</h3>
+        <p>Slow dances, memories, and songs that define us.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SECRET -->
+  <section class="section">
+
+    <h2>🔒 Secret Message</h2>
+
+    <div class="secret-box">
+      <input type="password" id="secretPass" placeholder="Enter secret code">
+      <button onclick="checkPass()">Unlock</button>
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+
+    <div class="modal-content">
+
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+
+      <h2 id="modal-title"></h2>
+
+      <p id="modal-message"></p>
+
+      <div id="extra-content"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(to bottom,#0f172a,#1e1b4b);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* Hearts */
+.hearts span{
+  position:fixed;
+  bottom:-50px;
+  animation:float 12s linear infinite;
+  opacity:0.5;
+  font-size:30px;
+}
+
+@keyframes float{
+  from{transform:translateY(0);}
+  to{transform:translateY(-120vh);}
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:90px 20px 40px;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+.hero p{
+  color:#d1d5db;
+  max-width:700px;
+  margin:auto;
+}
+
+/* Sections */
+.section{
+  padding:50px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+/* Cards */
+.card-container,
+.future-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card,
+.future-card{
+  background:rgba(255,255,255,0.08);
+  padding:20px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+/* Button */
+.open-btn{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg,#ff4ecd,#7c3aed);
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* Music */
+.music-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#7c3aed;
+  border:none;
+  padding:15px;
+  border-radius:50%;
+  color:white;
+  cursor:pointer;
+}
+
+/* Secret */
+.secret-box{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+}
+
+.secret-box input{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+}
+
+.secret-box button{
+  padding:12px;
+  border:none;
+  background:#ff4ecd;
+  color:white;
+  border-radius:10px;
+}
+
+/* Modal */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  background:#111827;
+  padding:30px;
+  border-radius:20px;
+  width:90%;
+  max-width:600px;
+}
+
+.close-btn{
+  float:right;
+  font-size:25px;
+  cursor:pointer;
+}
